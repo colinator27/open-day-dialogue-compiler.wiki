@@ -91,5 +91,7 @@ Scene opcodes:
    - Presents the choices to the user, and halts execution until user input.
    - In the case that no choices are available, it jumps straight to the end of the block.
    - Operand 1: end label id
-
-*work in progress, not fully detailed*
+- DebugLine (`0xD0`, operands: 1)
+   - Indicates what line the program is running at, from the source code.
+   - Not always present, as you need `-d` or `--debug` flag on the compiler.
+   - Operand 1: line number
