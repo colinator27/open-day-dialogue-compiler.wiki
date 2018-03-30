@@ -9,6 +9,9 @@ The header is very simple: a 4-byte ASCII (technically written as UTF8 but can b
 
 In hex, that is 0x4F504441.
 
+### File version
+As of version 3 of the file format, there is a unsigned 32-bit integer indicating the format version, directly after the "OPDA" header.
+
 ## String table
 The string table holds every string used in a program, and is referenced constantly.
 
