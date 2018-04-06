@@ -4,6 +4,8 @@ The file uses the little-endian byte order.
 
 Something to note is that namespaces is not something the interpreter ever has to worry about. The compiler expands every symbol to its full name/path.
 
+**This document applies to file format version 4.**
+
 ## Header
 The header is very simple: a 4-byte ASCII (technically written as UTF8 but can be treated as ASCII) text of "OPDA".
 
