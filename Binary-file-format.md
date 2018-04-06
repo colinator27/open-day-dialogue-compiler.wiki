@@ -44,7 +44,7 @@ It begins with a (signed) 32-bit integer: the count of definitions.
 
 Following is each entry, the count being the count of definitions, with the following format:
 - Unsigned 32-bit integer: key string ID
-- Unsigned 32-bit integer: value string ID
+- Unsigned 32-bit integer: value ID
 
 ## Command table
 The command table holds every (scene) command that is used in the code, not to be confused with the instructions.
