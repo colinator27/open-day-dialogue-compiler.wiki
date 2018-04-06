@@ -1,4 +1,6 @@
-Here is the list of opcodes:
+**This document applies to file format version 4.**
+
+Here is the list of opcodes for instructions:
 - Nop (`0x00`, operands: 0)
    - Does nothing.
 - Label (`0x01`, operands: 1)
@@ -91,6 +93,20 @@ Scene opcodes:
    - Presents the choices to the user, and halts execution until user input.
    - In the case that no choices are available, it jumps straight to the end of the block.
    - Operand 1: end label id
+- MakeArray (`0xBC`, operands: 1)
+   - Initializes and pushes a new, empty array to the stack.
+   - All indices default to `undefined`.
+   - Operand 1: length of array to allocate
+- SetArrayIndex (`0xBD`, operands: 0)
+   - Sets an index in an array to a value.
+   - On the top of the stack is the value to set to, followed by the index to assign, followed by the array.
+   - In the end, it pops off the value to set to and the index. The top of the stack is the modified array.
+- PushArrayIndex (`0xBE`, operands: 0)
+   - Pushes a value at an index in an array to the stack.
+   - On the top of the stack is the index, followed by the array.
+- PushVariable (`0xBF`, operands: 1)
+   - Pushes a variable's value to the stack.
+   - Operand 1: variable name string id
 - DebugLine (`0xD0`, operands: 1)
    - Indicates what line the program is running at, from the source code.
    - Not always present, as you need `-d` or `--debug` flag on the compiler.
