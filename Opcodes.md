@@ -1,11 +1,17 @@
 **This document applies to file format version 4.**
 
-Here is the list of opcodes for instructions:
+Following is the list of opcodes for instructions.
+
+#### Action-less instructions
+These instructions do not do anything when run, but have (important) use cases.
+
 - Nop (`0x00`, operands: 0)
    - Does nothing.
 - Label (`0x01`, operands: 1)
    - Signifies a label.
    - Operand 1: label id
+
+#### Stack operations
 - Push (`0xA0`, operands: 1)
    - Pushes a value onto the stack.
    - Operand 1: value id
@@ -18,7 +24,7 @@ Here is the list of opcodes for instructions:
 - Duplicate (`0xA3`, operands: 0)
    - Pushes a copy of the top value of the stack to the stack (duplicating it).
 
-Builtin operator opcodes (operate on stack values):
+#### Builtin operator opcodes (operate on stack values):
 - BOAdd (`0xC0`, operands: 0)
    - Builtin operator: Add (`+`)
 - BOSub (`0xC1`, operands: 0)
@@ -52,7 +58,7 @@ Builtin operator opcodes (operate on stack values):
 - BOInvert (`0xCF`, operands: 0)
    - Builtin operator: Unary invert (`!`)
 
-Scene opcodes:
+#### Scene opcodes:
 - Jump (`0xB0`, operands: 1)
    - Unconditionally jumps to a label.
    - Operand 1: label id
