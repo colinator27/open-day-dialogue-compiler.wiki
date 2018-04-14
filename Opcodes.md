@@ -24,7 +24,7 @@ These instructions do not do anything when run, but have (important) use cases.
 - Duplicate (`0xA3`, operands: 0)
    - Pushes a copy of the top value of the stack to the stack (duplicating it).
 
-#### Builtin operator opcodes (operate on stack values):
+#### Builtin operator opcodes (operate on stack values)
 - BOAdd (`0xC0`, operands: 0)
    - Builtin operator: Add (`+`)
 - BOSub (`0xC1`, operands: 0)
@@ -58,7 +58,7 @@ These instructions do not do anything when run, but have (important) use cases.
 - BOInvert (`0xCF`, operands: 0)
    - Builtin operator: Unary invert (`!`)
 
-#### Scene opcodes:
+#### Scene opcodes
 - Jump (`0xB0`, operands: 1)
    - Unconditionally jumps to a label.
    - Operand 1: label id
