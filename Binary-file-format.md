@@ -36,6 +36,7 @@ Following is each entry, the count being the count of values in the table, with 
    - For Int32 values: Signed 32-bit integer: value
    - For Double values: 64-bit floating-point number (double): value
    - For Boolean values: 1-byte boolean: value
+   - **Arrays are never written to a binary file, meaning that the interpreter does not have to read them.**
 
 ## Definitions
 This contains the definitions from the whole program.
