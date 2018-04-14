@@ -15,6 +15,8 @@ Here is the list of opcodes for instructions:
    - Convert a value on the top of the stack to another value.
    - Mainly unused.
    - Operand 1: New type, of `Value.Type`
+- Duplicate (`0xA3`, operands: 0)
+   - Pushes a copy of the top value of the stack to the stack (duplicating it).
 
 Builtin operator opcodes (operate on stack values):
 - BOAdd (`0xC0`, operands: 0)
@@ -99,8 +101,8 @@ Scene opcodes:
    - Operand 1: length of array to allocate
 - SetArrayIndex (`0xBD`, operands: 0)
    - Sets an index in an array to a value.
-   - On the top of the stack is the value to set to, followed by the index to assign, followed by the array.
-   - In the end, it pops off the value to set to and the index. The top of the stack is the modified array.
+   - On the top of the stack is the index to assign, followed by the value to set to, followed by the array.
+   - In the end, it pops off the index and value to set to (that were pushed to the stack beforehand). After it is run, the top of the stack is the modified array.
 - PushArrayIndex (`0xBE`, operands: 0)
    - Pushes a value at an index in an array to the stack.
    - On the top of the stack is the index, followed by the array.
